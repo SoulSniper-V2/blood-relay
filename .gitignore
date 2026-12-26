@@ -1,0 +1,10 @@
+lab/
+.DS_Store
+__pycache__/
+*.pyc
+.blood/
+
+/relay-bin
+/producer/
+/consumer/
+/broken/

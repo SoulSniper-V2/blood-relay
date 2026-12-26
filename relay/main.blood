@@ -1,0 +1,110 @@
+namespace relay
+
+// A transport for the v0.0.21 runner's immutable k2-verdicts rows.
+// Trust the producer and verify the outer checksum before importing.
+// Blood checks the inner digest and decides which passes still apply.
+const MAGIC: str = "BR021v1\n"
+const LIMIT: u64 = 67108864
+
+fn valid_hex(s: str, width: u64) -> bool {
+    if s.len() != width { return false }
+    for i in 0..width {
+        let b = s.byte(i)
+        if !(('0' <= b && b <= '9') || ('a' <= b && b <= 'f')) { return false }
+    }
+    true
+}
+
+fn valid_row(raw: [u8]) -> bool {
+    raw.len() > 40 && raw.len() <= 1048576 && std.bytes.load_u64_le(raw, 0) == raw.len() - 40
+}
+
+fn pack(store: str, file: str) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let dir = "$store/k2-verdicts"
+    let keys: Vec<str> = []
+    for shard in std.sys.Fs.list(dir)? {
+        if !(shard.kind is .Dir) || !valid_hex(shard.name, 2) { continue }
+        for row in std.sys.Fs.list("$dir/${shard.name}")? {
+            if row.kind is .File && valid_hex(row.name, 64) && row.name.starts_with(shard.name) {
+                keys.push(row.name.clone())
+            }
+        }
+    }
+    if keys.is_empty() || std.sys.Fs.exists(file)? { return 2 }
+    keys.sort()
+    let out = std.bytes.Bytes.new()
+    out.push_str(MAGIC)
+    out.push_u64_le(keys.len())
+    for key in keys {
+        let raw = std.sys.Fs.read("$dir/${key[0..2]}/$key")?
+        if !valid_row(raw.view_of()) || out.len() + 64 + raw.len() > LIMIT { return 2 }
+        out.push_str(key)
+        out.push_bytes(raw.view_of())
+    }
+    std.sys.Fs.write(file, std.bytes.Bytes.into_vec(move out))?
+    std.sys.Stdio.eprintln("packed ${keys.len()} verdicts")
+    0
+}
+
+struct Row { key: str, start: u64, end: u64 }
+
+fn parse(buf: [u8]) -> Option<Vec<Row>> {
+    if buf.len() < 16 || buf.len() > LIMIT { return .None }
+    for i in 0..8u64 { if buf[i] != MAGIC.byte(i) { return .None } }
+    let count = std.bytes.load_u64_le(buf, 8)
+    if count == 0 || count > buf.len() / 105 { return .None }
+    let rows: Vec<Row> = []
+    let at = 16u64
+    let prev: str = ""
+    for _ in 0..count {
+        if buf.len() - at < 104 { return .None }
+        let key = std.text.from_utf8_slice(buf[at..at+64]) ?? return .None
+        if !valid_hex(key, 64) || key <= prev { return .None }
+        prev = key.clone()
+        at += 64
+        let n = std.bytes.load_u64_le(buf, at)
+        if n > buf.len() - at - 40 { return .None }
+        let end = at + 40 + n
+        if !valid_row(buf[at..end]) { return .None }
+        rows.push(Row { key: move key, start: at, end })
+        at = end
+    }
+    if at != buf.len() { return .None }
+    .Some(move rows)
+}
+
+fn unpack(file: str, store: str) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails { std.sys.IoError } {
+    let tmp = "$store.relay-tmp"
+    if std.sys.Fs.exists(store)? || std.sys.Fs.exists(tmp)? { return 2 }
+    let buf = std.sys.Fs.read(file)?
+    let .Some(rows) = parse(buf.view_of()) else { return 2 }
+    for row in rows {
+        let shard = "$tmp/k2-verdicts/${row.key[0..2]}"
+        std.sys.Fs.make_dir_all(shard)?
+        std.sys.Fs.write("$shard/${row.key}", buf.slice(row.start, row.end))?
+    }
+    std.sys.Fs.rename(tmp, store)?
+    std.sys.Stdio.eprintln("restored ${rows.len()} candidates")
+    0
+}
+
+pub fn main() -> u8 {
+    provide { std.sys.Host } {
+        let args = std.os.args()
+        let status: u8 = try {
+            if args.len() == 3 && args[0] == "pack" { pack(args[1], args[2])? }
+            else if args.len() == 3 && args[0] == "unpack" { unpack(args[1], args[2])? }
+            else { 2u8 }
+        } catch { std.sys.IoError { .. } => 1u8 }
+        if status != 0 { std.sys.Stdio.eprintln("relay: expected pack STORE NEW_FILE or unpack FILE NEW_STORE. Check input, permissions and fresh output.") }
+        status
+    }
+}
+
+test "reject non-hexadecimal keys, broken framing and short input" {
+    assert valid_hex("0a", 2)
+    assert !valid_hex("..", 2)
+    assert !valid_hex("ff/", 2)
+    assert parse(std.bytes.of_str("BR021v1\n").view_of()).is_none()
+    assert !valid_row(std.bytes.of_str("short").view_of())
+}

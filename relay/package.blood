@@ -1,0 +1,6 @@
+Package {
+    name: "relay"
+    src: "."
+    entry: "relay.main"
+    ffi: Ffi {}
+}
