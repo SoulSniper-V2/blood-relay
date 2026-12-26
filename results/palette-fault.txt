@@ -1,0 +1,9 @@
+query-v2 test scope=workspace
+palette.swatch 112 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 16742144 != 30719
+  rerun: blood test 'palette.swatch 112' --engine vm
+  stack:
+  palette:palette.swatch 112
+  entry.report
+    idx = 0
+listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255

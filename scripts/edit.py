@@ -15,4 +15,4 @@ if variant == 'broken':
     path.write_text(text.replace(before, 'base.Color { r:b,g,b:r,a:255 }'))
 if variant == 'extra':
     with (root/'pkg/engine/web/css_tests.blood').open('a') as f:
-        f.write('\ntest "relay checks an independent patch" { assert 7 * 6 == 42 }\n')
+        f.write('\ntest "relay checks an independent patch" { assert 7u64 * 6u64 == 42u64 }\n')

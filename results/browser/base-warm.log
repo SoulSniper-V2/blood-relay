@@ -1,0 +1,88 @@
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.090 scan=881.123 (1405/25731 units) plan=3620.021 leaves=99.106 ask=420.753 ir=0.001 glue=1818.675 render=27.712 publish=0.000 fence=1.472 ns=6907719068 end_ns=1569755746118
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.086 scan=722.880 (26676/5615 units) plan=3708.987 leaves=123.818 ask=482.089 ir=0.001 glue=1821.522 render=31.178 publish=0.000 fence=2.246 ns=6940723689 end_ns=1604270320043
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.096 scan=523.402 (26647/614 units) plan=3737.756 leaves=101.465 ask=390.964 ir=0.001 glue=1473.508 render=23.336 publish=0.000 fence=2.816 ns=6288211230 end_ns=1628024368327
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.082 scan=109.925 (6096/398 units) plan=593.283 leaves=41.802 ask=167.730 ir=0.001 glue=250.167 render=13.163 publish=0.000 fence=1.196 ns=1186452819 end_ns=1637070771525
+test-profile emit_receipt hits=102 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.084 scan=60.332 (1322/2368 units) plan=79.998 leaves=21.046 ask=117.389 ir=0.001 glue=376.812 render=3.724 publish=0.000 fence=1.014 ns=667069214 end_ns=1642537458980
+test-profile emit_receipt hits=46 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.070 scan=16.249 (487/616 units) plan=15.082 leaves=18.970 ask=30.481 ir=0.001 glue=5.357 render=0.100 publish=0.000 fence=0.122 ns=88183286 end_ns=1646847205822
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.138 scan=62.272 (483/4895 units) plan=130.977 leaves=21.390 ask=140.376 ir=0.001 glue=835.967 render=5.463 publish=0.000 fence=1.102 ns=1205404373 end_ns=1651693351484
+test-profile emit_receipt hits=54 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.067 scan=32.911 (544/956 units) plan=19.885 leaves=8.385 ask=25.442 ir=0.001 glue=23.351 render=0.460 publish=0.000 fence=0.199 ns=113222834 end_ns=1654615622473
+test-profile emit_receipt hits=102 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.069 scan=52.406 (567/4530 units) plan=76.098 leaves=26.360 ask=96.790 ir=0.001 glue=202.104 render=4.610 publish=0.000 fence=1.036 ns=469016565 end_ns=1656333503614
+test-profile emit_receipt hits=46 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.088 scan=11.850 (1052/48 units) plan=19.255 leaves=12.151 ask=24.757 ir=0.001 glue=16.186 render=0.460 publish=0.000 fence=0.148 ns=86879556 end_ns=1657173050830
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.069 scan=56.352 (717/6582 units) plan=147.054 leaves=28.179 ask=196.356 ir=0.001 glue=647.155 render=6.817 publish=0.000 fence=0.942 ns=1093510830 end_ns=1658740913118
+test-profile emit_receipt hits=102 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.079 scan=67.743 (1224/5028 units) plan=87.975 leaves=32.311 ask=101.112 ir=0.001 glue=104.266 render=3.604 publish=0.000 fence=0.767 ns=407432902 end_ns=1659651072187
+test-profile emit_receipt hits=34 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.079 scan=16.887 (463/227 units) plan=11.915 leaves=16.656 ask=11.006 ir=0.001 glue=11.626 render=0.327 publish=0.000 fence=0.155 ns=69976124 end_ns=1659920120825
+test-profile emit_receipt hits=166 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.083 scan=533.622 (685/25839 units) plan=3358.683 leaves=82.993 ask=83.383 ir=0.001 glue=699.193 render=20.205 publish=0.000 fence=1.348 ns=4810500160 end_ns=1670600198080
+test-profile emit_receipt hits=46 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.082 scan=33.763 (1029/12 units) plan=11.945 leaves=7.752 ask=23.892 ir=0.001 glue=24.971 render=0.744 publish=0.000 fence=0.140 ns=105146979 end_ns=1674634181210
+test-profile emit_receipt hits=54 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.077 scan=22.522 (656/1261 units) plan=23.813 leaves=16.114 ask=50.418 ir=0.001 glue=31.944 render=1.295 publish=0.000 fence=0.250 ns=149591278 end_ns=1675060205260
+test-profile emit_receipt hits=46 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.084 scan=22.919 (887/1180 units) plan=24.039 leaves=16.897 ask=32.348 ir=0.001 glue=22.290 render=0.960 publish=0.000 fence=0.187 ns=122801342 end_ns=1675350660689
+test-profile emit_receipt hits=54 misses=0 compiled=0 cc_ms=0.000 emit (ms): probe=0.073 scan=22.812 (882/591 units) plan=24.512 leaves=12.086 ask=8.085 ir=0.000 glue=6.778 render=0.335 publish=0.000 fence=0.233 ns=77218466 end_ns=1676356805625
+query-v2 test scope=workspace
+css.CSS fuzz tokens, nesting, malformed and dynamic values cannot trap (depth 0, Direct) native
+  pass cases=8
+css.a partial restyle gives what a whole pass gives (depth 0, Direct) native
+  pass cases=8
+css.a query finds what matching every element finds (depth 0, Direct) native
+  pass cases=8
+css.answers of :has() kept for a whole tree are those of looking below each element (depth 0, Direct) native
+  pass cases=8
+fonts.font fuzz: bytes, truncated tables and mutations do not trap (depth 0, Direct) vm
+  pass cases=8
+js.finding text gives the first place, for every width and length (depth 0, Direct) vm
+  pass cases=8
+layout.any sequence of edits gives the boxes of a cold layout (depth 0, Direct) native
+  pass cases=8
+layout.boxes kept across a change of style are those of a new layout (depth 0, Direct) native
+  pass cases=8
+layout.differential block continuation across fractional constraints and changing append boundaries (depth 0, Direct) native
+  pass cases=8
+layout.differential paint journals on ordinary, anonymous and shared boxes (depth 0, Direct) native
+  pass cases=8
+layout.differential reflow with random tree, style, text, table and float changes (depth 0, Direct) native
+  pass cases=8
+layout.mixed layout arenas stay connected and indexable (depth 0, Direct) native
+  pass cases=8
+layout.resumed solves give the boxes of a cold layout (depth 0, Direct) native
+  pass cases=8
+layout.shrink-to-fit flex rows keep atomic labels on one line (depth 0, Direct) native
+  pass cases=8
+net.fuzz HTTP/2 traffic with bytes changed (depth 0, Direct) native
+  pass cases=8
+net.fuzz HTTP/2 traffic, whole and in pieces (depth 0, Direct) native
+  pass cases=8
+raster.a layer that was drawn on in part gives what a whole one gives (depth 0, Direct) vm
+  cutover to native: VM byte cap spent (67108864)
+  pass cases=8
+tls12.fuzz arbitrary stream and record framing (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz authenticated post-handshake control records (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz framed handshakes and DER diagnostics (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz recorded handshake lengths contents and truncations (depth 0, Direct) native
+  pass cases=8
+web.style invalidation: frames, class changes and retargeted transitions agree with a new start (depth 0, Direct) native
+  pass cases=8
+ok listed=0 picked=2665 executed=2095 passed=2665 failed=0 skipped=0 refused=0 cached=570
+	Command being timed: "env BLOOD_TEST_COHORT=1 BLOOD_TEST_VM=1 BLOOD_TEST_PROFILE=1 blood test --all-reaching"
+	User time (seconds): 842.14
+	System time (seconds): 360.18
+	Percent of CPU this job got: 403%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:58.17
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 21324572
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1839
+	Minor (reclaiming a frame) page faults: 14899970
+	Voluntary context switches: 368153
+	Involuntary context switches: 36754
+	Swaps: 0
+	File system inputs: 3536648
+	File system outputs: 4414336
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

@@ -1,0 +1,114 @@
+query-v2 test scope=workspace
+palette.swatch 0 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 65791 != 255
+  rerun: blood test 'palette.swatch 0' --engine vm
+  stack:
+  palette:palette.swatch 0
+  entry.report
+    idx = 0
+palette.swatch 1 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 1179886 != 1114350
+  rerun: blood test 'palette.swatch 1' --engine vm
+  stack:
+  palette:palette.swatch 1
+  entry.report
+    idx = 0
+palette.swatch 10 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 11206741 != 11141205
+  rerun: blood test 'palette.swatch 10' --engine vm
+  stack:
+  palette:palette.swatch 10
+  entry.report
+    idx = 0
+palette.swatch 11 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 12320836 != 12255300
+  rerun: blood test 'palette.swatch 11' --engine vm
+  stack:
+  palette:palette.swatch 11
+  entry.report
+    idx = 0
+palette.swatch 12 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 13434931 != 13369395
+  rerun: blood test 'palette.swatch 12' --engine vm
+  stack:
+  palette:palette.swatch 12
+  entry.report
+    idx = 0
+palette.swatch 13 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 14549026 != 14483490
+  rerun: blood test 'palette.swatch 13' --engine vm
+  stack:
+  palette:palette.swatch 13
+  entry.report
+    idx = 0
+palette.swatch 14 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 15663121 != 15597585
+  rerun: blood test 'palette.swatch 14' --engine vm
+  stack:
+  palette:palette.swatch 14
+  entry.report
+    idx = 0
+palette.swatch 15 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 16777216 != 16711680
+  rerun: blood test 'palette.swatch 15' --engine vm
+  stack:
+  palette:palette.swatch 15
+  entry.report
+    idx = 0
+palette.swatch 2 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 2293981 != 2228445
+  rerun: blood test 'palette.swatch 2' --engine vm
+  stack:
+  palette:palette.swatch 2
+  entry.report
+    idx = 0
+palette.swatch 3 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 3408076 != 3342540
+  rerun: blood test 'palette.swatch 3' --engine vm
+  stack:
+  palette:palette.swatch 3
+  entry.report
+    idx = 0
+palette.swatch 4 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 4522171 != 4456635
+  rerun: blood test 'palette.swatch 4' --engine vm
+  stack:
+  palette:palette.swatch 4
+  entry.report
+    idx = 0
+palette.swatch 5 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 5636266 != 5570730
+  rerun: blood test 'palette.swatch 5' --engine vm
+  stack:
+  palette:palette.swatch 5
+  entry.report
+    idx = 0
+palette.swatch 6 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 6750361 != 6684825
+  rerun: blood test 'palette.swatch 6' --engine vm
+  stack:
+  palette:palette.swatch 6
+  entry.report
+    idx = 0
+palette.swatch 7 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 7864456 != 7798920
+  rerun: blood test 'palette.swatch 7' --engine vm
+  stack:
+  palette:palette.swatch 7
+  entry.report
+    idx = 0
+palette.swatch 8 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 8978551 != 8913015
+  rerun: blood test 'palette.swatch 8' --engine vm
+  stack:
+  palette:palette.swatch 8
+  entry.report
+    idx = 0
+palette.swatch 9 (depth 0, Direct) vm
+  fail cases=1: assertion_failed: 10092646 != 10027110
+  rerun: blood test 'palette.swatch 9' --engine vm
+  stack:
+  palette:palette.swatch 9
+  entry.report
+    idx = 0
+listed=0 picked=256 executed=16 passed=240 failed=16 skipped=0 refused=0 cached=240

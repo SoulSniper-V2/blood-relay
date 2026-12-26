@@ -78,10 +78,19 @@ fn unpack(file: str, store: str) -> u8 needs { std.sys.Fs, std.sys.Stdio } fails
     if std.sys.Fs.exists(store)? || std.sys.Fs.exists(tmp)? { return 2 }
     let buf = std.sys.Fs.read(file)?
     let .Some(rows) = parse(buf.view_of()) else { return 2 }
+    // Sorted keys visit each shard once. A private staging directory makes
+    // per-row fsync and atomic replacement unnecessary for ephemeral imports.
+    let previous: str = ""
     for row in rows {
         let shard = "$tmp/k2-verdicts/${row.key[0..2]}"
-        std.sys.Fs.make_dir_all(shard)?
-        std.sys.Fs.write("$shard/${row.key}", buf.slice(row.start, row.end))?
+        if shard != previous {
+            std.sys.Fs.make_dir_all(shard)?
+            previous = shard.clone()
+        }
+        let fd = std.sys.Fs.open("$shard/${row.key}", .CreateNew)?
+        let result = try std.sys.Fs.write_all(fd, buf.view_of()[row.start..row.end])
+        std.sys.Fs.close(move fd)?
+        if result is .Err(err) { fail err }
     }
     std.sys.Fs.rename(tmp, store)?
     std.sys.Stdio.eprintln("restored ${rows.len()} candidates")

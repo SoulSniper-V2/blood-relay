@@ -1,0 +1,100 @@
+{"patch": 0, "pixel": 112, "mode": "fault", "arm": "cold", "ms": 12111.48, "exit": 1, "failures": ["112"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 0, "pixel": 112, "mode": "fault", "arm": "relay", "ms": 900.22, "exit": 1, "failures": ["112"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 1, "pixel": 185, "mode": "edit", "arm": "cold", "ms": 11622.89, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 1, "pixel": 185, "mode": "edit", "arm": "relay", "ms": 448.3, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 2, "pixel": 2, "mode": "fault", "arm": "relay", "ms": 422.69, "exit": 1, "failures": ["2"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 2, "pixel": 2, "mode": "fault", "arm": "cold", "ms": 11549.34, "exit": 1, "failures": ["2"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 3, "pixel": 75, "mode": "edit", "arm": "relay", "ms": 450.98, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 3, "pixel": 75, "mode": "edit", "arm": "cold", "ms": 11633.74, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 4, "pixel": 148, "mode": "fault", "arm": "cold", "ms": 11115.35, "exit": 1, "failures": ["148"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 4, "pixel": 148, "mode": "fault", "arm": "relay", "ms": 470.07, "exit": 1, "failures": ["148"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 5, "pixel": 221, "mode": "edit", "arm": "cold", "ms": 10913.39, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 5, "pixel": 221, "mode": "edit", "arm": "relay", "ms": 429.92, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 6, "pixel": 38, "mode": "fault", "arm": "relay", "ms": 401.39, "exit": 1, "failures": ["38"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 6, "pixel": 38, "mode": "fault", "arm": "cold", "ms": 11331.6, "exit": 1, "failures": ["38"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 7, "pixel": 111, "mode": "edit", "arm": "relay", "ms": 875.16, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 7, "pixel": 111, "mode": "edit", "arm": "cold", "ms": 11177.64, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 8, "pixel": 184, "mode": "fault", "arm": "cold", "ms": 11410.19, "exit": 1, "failures": ["184"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 8, "pixel": 184, "mode": "fault", "arm": "relay", "ms": 3763.62, "exit": 1, "failures": ["184"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 9, "pixel": 1, "mode": "edit", "arm": "cold", "ms": 13105.23, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 9, "pixel": 1, "mode": "edit", "arm": "relay", "ms": 954.45, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 10, "pixel": 74, "mode": "fault", "arm": "relay", "ms": 705.61, "exit": 1, "failures": ["74"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 10, "pixel": 74, "mode": "fault", "arm": "cold", "ms": 11708.64, "exit": 1, "failures": ["74"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 11, "pixel": 147, "mode": "edit", "arm": "relay", "ms": 443.51, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 11, "pixel": 147, "mode": "edit", "arm": "cold", "ms": 11930.09, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 12, "pixel": 220, "mode": "fault", "arm": "cold", "ms": 11846.12, "exit": 1, "failures": ["220"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 12, "pixel": 220, "mode": "fault", "arm": "relay", "ms": 479.85, "exit": 1, "failures": ["220"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 13, "pixel": 37, "mode": "edit", "arm": "cold", "ms": 11479.95, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 13, "pixel": 37, "mode": "edit", "arm": "relay", "ms": 446.87, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 14, "pixel": 110, "mode": "fault", "arm": "relay", "ms": 462.88, "exit": 1, "failures": ["110"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 14, "pixel": 110, "mode": "fault", "arm": "cold", "ms": 11951.73, "exit": 1, "failures": ["110"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 15, "pixel": 183, "mode": "edit", "arm": "relay", "ms": 427.69, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 15, "pixel": 183, "mode": "edit", "arm": "cold", "ms": 11416.95, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 16, "pixel": 0, "mode": "fault", "arm": "cold", "ms": 11802.25, "exit": 1, "failures": ["0"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 16, "pixel": 0, "mode": "fault", "arm": "relay", "ms": 869.57, "exit": 1, "failures": ["0"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 17, "pixel": 73, "mode": "edit", "arm": "cold", "ms": 12356.79, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 17, "pixel": 73, "mode": "edit", "arm": "relay", "ms": 1094.47, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 18, "pixel": 146, "mode": "fault", "arm": "relay", "ms": 539.5, "exit": 1, "failures": ["146"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 18, "pixel": 146, "mode": "fault", "arm": "cold", "ms": 11184.31, "exit": 1, "failures": ["146"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 19, "pixel": 219, "mode": "edit", "arm": "relay", "ms": 519.02, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 19, "pixel": 219, "mode": "edit", "arm": "cold", "ms": 11531.43, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 20, "pixel": 36, "mode": "fault", "arm": "cold", "ms": 11968.62, "exit": 1, "failures": ["36"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 20, "pixel": 36, "mode": "fault", "arm": "relay", "ms": 603.64, "exit": 1, "failures": ["36"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 21, "pixel": 109, "mode": "edit", "arm": "cold", "ms": 11875.48, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 21, "pixel": 109, "mode": "edit", "arm": "relay", "ms": 521.97, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 22, "pixel": 182, "mode": "fault", "arm": "relay", "ms": 578.31, "exit": 1, "failures": ["182"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 22, "pixel": 182, "mode": "fault", "arm": "cold", "ms": 12138.33, "exit": 1, "failures": ["182"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 23, "pixel": 255, "mode": "edit", "arm": "relay", "ms": 867.87, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 23, "pixel": 255, "mode": "edit", "arm": "cold", "ms": 12446.48, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 24, "pixel": 72, "mode": "fault", "arm": "cold", "ms": 13658.65, "exit": 1, "failures": ["72"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 24, "pixel": 72, "mode": "fault", "arm": "relay", "ms": 455.84, "exit": 1, "failures": ["72"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 25, "pixel": 145, "mode": "edit", "arm": "cold", "ms": 11735.68, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 25, "pixel": 145, "mode": "edit", "arm": "relay", "ms": 949.77, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 26, "pixel": 218, "mode": "fault", "arm": "relay", "ms": 816.36, "exit": 1, "failures": ["218"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 26, "pixel": 218, "mode": "fault", "arm": "cold", "ms": 11276.39, "exit": 1, "failures": ["218"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 27, "pixel": 35, "mode": "edit", "arm": "relay", "ms": 1646.79, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 27, "pixel": 35, "mode": "edit", "arm": "cold", "ms": 11396.32, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 28, "pixel": 108, "mode": "fault", "arm": "cold", "ms": 11661.89, "exit": 1, "failures": ["108"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 28, "pixel": 108, "mode": "fault", "arm": "relay", "ms": 763.61, "exit": 1, "failures": ["108"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 29, "pixel": 181, "mode": "edit", "arm": "cold", "ms": 11506.19, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 29, "pixel": 181, "mode": "edit", "arm": "relay", "ms": 566.79, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 30, "pixel": 254, "mode": "fault", "arm": "relay", "ms": 555.01, "exit": 1, "failures": ["254"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 30, "pixel": 254, "mode": "fault", "arm": "cold", "ms": 11746.29, "exit": 1, "failures": ["254"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 31, "pixel": 71, "mode": "edit", "arm": "relay", "ms": 709.09, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 31, "pixel": 71, "mode": "edit", "arm": "cold", "ms": 11829.81, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 32, "pixel": 144, "mode": "fault", "arm": "cold", "ms": 11514.11, "exit": 1, "failures": ["144"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 32, "pixel": 144, "mode": "fault", "arm": "relay", "ms": 634.54, "exit": 1, "failures": ["144"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 33, "pixel": 217, "mode": "edit", "arm": "cold", "ms": 11706.57, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 33, "pixel": 217, "mode": "edit", "arm": "relay", "ms": 667.91, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 34, "pixel": 34, "mode": "fault", "arm": "relay", "ms": 538.31, "exit": 1, "failures": ["34"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 34, "pixel": 34, "mode": "fault", "arm": "cold", "ms": 14026.29, "exit": 1, "failures": ["34"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 35, "pixel": 107, "mode": "edit", "arm": "relay", "ms": 1722.48, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 35, "pixel": 107, "mode": "edit", "arm": "cold", "ms": 12409.97, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 36, "pixel": 180, "mode": "fault", "arm": "cold", "ms": 12774.44, "exit": 1, "failures": ["180"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 36, "pixel": 180, "mode": "fault", "arm": "relay", "ms": 686.58, "exit": 1, "failures": ["180"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 37, "pixel": 253, "mode": "edit", "arm": "cold", "ms": 12471.99, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 37, "pixel": 253, "mode": "edit", "arm": "relay", "ms": 731.77, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 38, "pixel": 70, "mode": "fault", "arm": "relay", "ms": 706.29, "exit": 1, "failures": ["70"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 38, "pixel": 70, "mode": "fault", "arm": "cold", "ms": 11877.59, "exit": 1, "failures": ["70"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 39, "pixel": 143, "mode": "edit", "arm": "relay", "ms": 501.51, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 39, "pixel": 143, "mode": "edit", "arm": "cold", "ms": 11728.21, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 40, "pixel": 216, "mode": "fault", "arm": "cold", "ms": 11608.53, "exit": 1, "failures": ["216"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 40, "pixel": 216, "mode": "fault", "arm": "relay", "ms": 624.36, "exit": 1, "failures": ["216"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 41, "pixel": 33, "mode": "edit", "arm": "cold", "ms": 11754.28, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 41, "pixel": 33, "mode": "edit", "arm": "relay", "ms": 491.32, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 42, "pixel": 106, "mode": "fault", "arm": "relay", "ms": 487.41, "exit": 1, "failures": ["106"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 42, "pixel": 106, "mode": "fault", "arm": "cold", "ms": 11621.33, "exit": 1, "failures": ["106"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 43, "pixel": 179, "mode": "edit", "arm": "relay", "ms": 817.18, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 43, "pixel": 179, "mode": "edit", "arm": "cold", "ms": 12659.52, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 44, "pixel": 252, "mode": "fault", "arm": "cold", "ms": 13341.86, "exit": 1, "failures": ["252"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 44, "pixel": 252, "mode": "fault", "arm": "relay", "ms": 838.22, "exit": 1, "failures": ["252"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 45, "pixel": 69, "mode": "edit", "arm": "cold", "ms": 14352.18, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 45, "pixel": 69, "mode": "edit", "arm": "relay", "ms": 620.47, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 46, "pixel": 142, "mode": "fault", "arm": "relay", "ms": 741.04, "exit": 1, "failures": ["142"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 46, "pixel": 142, "mode": "fault", "arm": "cold", "ms": 12099.68, "exit": 1, "failures": ["142"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 47, "pixel": 215, "mode": "edit", "arm": "relay", "ms": 578.97, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}
+{"patch": 47, "pixel": 215, "mode": "edit", "arm": "cold", "ms": 12273.89, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 48, "pixel": 32, "mode": "fault", "arm": "cold", "ms": 11956.13, "exit": 1, "failures": ["32"], "receipt": "listed=0 picked=256 executed=256 passed=255 failed=1 skipped=0 refused=0"}
+{"patch": 48, "pixel": 32, "mode": "fault", "arm": "relay", "ms": 589.51, "exit": 1, "failures": ["32"], "receipt": "listed=0 picked=256 executed=1 passed=255 failed=1 skipped=0 refused=0 cached=255"}
+{"patch": 49, "pixel": 105, "mode": "edit", "arm": "cold", "ms": 11856.25, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=256 passed=256 failed=0 skipped=0 refused=0"}
+{"patch": 49, "pixel": 105, "mode": "edit", "arm": "relay", "ms": 617.22, "exit": 0, "failures": [], "receipt": "ok listed=0 picked=256 executed=1 passed=256 failed=0 skipped=0 refused=0 cached=255"}

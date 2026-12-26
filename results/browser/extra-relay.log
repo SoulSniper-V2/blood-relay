@@ -1,0 +1,148 @@
+test-profile clang_stage jobs=166 reused=0 ns=13309605 end_ns=630828647476
+test-profile emit_receipt hits=0 misses=166 compiled=166 cc_ms=2369.171 emit (ms): probe=0.100 scan=510.176 (0/27261 units) plan=3479.734 leaves=81.431 ask=3.346 ir=7548.110 glue=0.000 render=0.000 publish=1259.816 fence=0.438  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=144  objs: compiled=166 local=0 backing=0 host=0/166 ns=15262775303 end_ns=634445739491
+test-profile clang_stage jobs=165 reused=0 ns=5937757 end_ns=639162290868
+test-profile emit_receipt hits=1 misses=165 compiled=165 cc_ms=405.019 emit (ms): probe=0.068 scan=69.496 (6096/398 units) plan=572.511 leaves=27.340 ask=2.623 ir=769.364 glue=33.665 render=49.057 publish=342.624 fence=0.373  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=144  objs: compiled=165 local=0 backing=0 host=0/165 ns=2440625957 end_ns=639903885211
+test-profile clang_stage jobs=157 reused=0 ns=13210335 end_ns=655550857950
+test-profile emit_receipt hits=9 misses=157 compiled=157 cc_ms=2287.637 emit (ms): probe=0.064 scan=356.675 (6128/21008 units) plan=3511.089 leaves=73.790 ask=3.803 ir=4996.130 glue=106.455 render=96.631 publish=1383.028 fence=0.429  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=136  objs: compiled=157 local=0 backing=0 host=0/157 ns=13807284695 end_ns=659207630376
+test-profile clang_stage jobs=165 reused=0 ns=6649945 end_ns=667927037774
+test-profile emit_receipt hits=1 misses=165 compiled=165 cc_ms=369.512 emit (ms): probe=0.076 scan=61.937 (5027/351 units) plan=135.744 leaves=18.759 ask=2.391 ir=329.272 glue=39.159 render=30.762 publish=507.939 fence=0.387  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=144  objs: compiled=165 local=0 backing=0 host=0/165 ns=1543008823 end_ns=668797474026
+test-profile clang_stage jobs=100 reused=0 ns=4279079 end_ns=673205438020
+test-profile emit_receipt hits=2 misses=100 compiled=100 cc_ms=276.369 emit (ms): probe=0.073 scan=29.101 (2892/798 units) plan=79.016 leaves=17.199 ask=2.050 ir=231.755 glue=23.289 render=26.695 publish=282.074 fence=0.663  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=79  objs: compiled=100 local=0 backing=0 host=0/100 ns=998678512 end_ns=673758555712
+test-profile clang_stage jobs=166 reused=0 ns=14761411 end_ns=690311652685
+test-profile emit_receipt hits=0 misses=166 compiled=166 cc_ms=2977.741 emit (ms): probe=0.066 scan=536.663 (3408/28883 units) plan=3556.349 leaves=87.939 ask=3.832 ir=5287.575 glue=105.649 render=108.677 publish=1445.891 fence=0.392  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=144  objs: compiled=166 local=0 backing=0 host=0/166 ns=15186867503 end_ns=694719833003
+test-profile clang_stage jobs=165 reused=0 ns=7204307 end_ns=700203380595
+test-profile emit_receipt hits=1 misses=165 compiled=165 cc_ms=518.230 emit (ms): probe=0.062 scan=72.260 (7163/136 units) plan=164.049 leaves=30.452 ask=3.988 ir=422.730 glue=37.251 render=36.177 publish=514.792 fence=0.769  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=144  objs: compiled=165 local=0 backing=0 host=0/165 ns=1869974484 end_ns=701229402822
+test-profile clang_stage jobs=24 reused=0 ns=710235 end_ns=703392248936
+test-profile emit_receipt hits=1 misses=28 compiled=24 cc_ms=42.883 emit (ms): probe=0.069 scan=13.613 (530/2 units) plan=9.041 leaves=14.388 ask=0.713 ir=16.978 glue=0.902 render=1.415 publish=78.258 fence=0.116  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=7  objs: compiled=24 local=0 backing=0 host=0/24 ns=180401928 end_ns=703510823725
+test-profile clang_stage jobs=10 reused=1 ns=263396 end_ns=705592433497
+test-profile emit_receipt hits=6 misses=18 compiled=10 cc_ms=15.167 emit (ms): probe=0.067 scan=3.311 (464/17 units) plan=6.548 leaves=13.228 ask=0.308 ir=7.150 glue=0.537 render=0.679 publish=47.154 fence=0.506  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=2  objs: compiled=10 local=0 backing=0 host=1/10 ns=95582331 end_ns=705653198422
+test-profile clang_stage jobs=39 reused=0 ns=1254491 end_ns=711568316939
+test-profile emit_receipt hits=1 misses=39 compiled=39 cc_ms=72.519 emit (ms): probe=0.072 scan=7.283 (463/232 units) plan=13.439 leaves=15.935 ask=0.857 ir=47.458 glue=1.775 render=1.953 publish=88.698 fence=0.138  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=18  objs: compiled=39 local=0 backing=0 host=0/39 ns=252669468 end_ns=711727738007
+test-profile clang_stage jobs=18 reused=0 ns=492909 end_ns=715401616721
+test-profile emit_receipt hits=6 misses=18 compiled=18 cc_ms=67.566 emit (ms): probe=0.075 scan=5.604 (466/57 units) plan=8.531 leaves=14.065 ask=0.382 ir=45.799 glue=0.817 render=0.994 publish=55.682 fence=0.547  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=2  objs: compiled=18 local=0 backing=0 host=0/18 ns=201502929 end_ns=715522938300
+test-profile clang_stage jobs=101 reused=0 ns=5831246 end_ns=724982975975
+test-profile emit_receipt hits=1 misses=101 compiled=101 cc_ms=346.292 emit (ms): probe=0.060 scan=45.982 (467/5785 units) plan=77.062 leaves=26.466 ask=2.614 ir=216.903 glue=10.603 render=14.085 publish=168.755 fence=0.291  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=80  objs: compiled=101 local=0 backing=0 host=0/101 ns=940510282 end_ns=725490732678
+test-profile clang_stage jobs=41 reused=0 ns=2088152 end_ns=726400631593
+test-profile emit_receipt hits=1 misses=41 compiled=41 cc_ms=98.632 emit (ms): probe=0.073 scan=19.535 (863/217 units) plan=15.922 leaves=7.298 ask=0.738 ir=75.533 glue=1.946 render=2.949 publish=115.526 fence=0.148  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=20  objs: compiled=41 local=0 backing=0 host=0/41 ns=342927373 end_ns=726610187802
+test-profile clang_stage jobs=101 reused=0 ns=5882223 end_ns=730839452040
+test-profile emit_receipt hits=1 misses=101 compiled=101 cc_ms=350.524 emit (ms): probe=0.063 scan=49.602 (529/4568 units) plan=78.733 leaves=21.037 ask=1.795 ir=209.889 glue=15.193 render=30.143 publish=236.221 fence=0.351  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=80  objs: compiled=101 local=0 backing=0 host=0/101 ns=1021263269 end_ns=731418281219
+test-profile clang_stage jobs=45 reused=0 ns=2720761 end_ns=732654646956
+test-profile emit_receipt hits=1 misses=45 compiled=45 cc_ms=113.100 emit (ms): probe=0.078 scan=11.517 (1078/4 units) plan=20.674 leaves=9.251 ask=0.812 ir=81.599 glue=2.972 render=3.709 publish=124.250 fence=0.142  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=24  objs: compiled=45 local=0 backing=0 host=0/45 ns=377154902 end_ns=732885744346
+test-profile clang_stage jobs=37 reused=0 ns=1910035 end_ns=735239093750
+test-profile emit_receipt hits=1 misses=37 compiled=37 cc_ms=86.192 emit (ms): probe=0.069 scan=8.020 (465/297 units) plan=9.954 leaves=13.472 ask=0.511 ir=39.432 glue=1.711 render=1.498 publish=100.885 fence=0.216  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=16  objs: compiled=37 local=0 backing=0 host=0/37 ns=265108475 end_ns=735418164862
+test-profile clang_stage jobs=23 reused=0 ns=971307 end_ns=736123848560
+test-profile emit_receipt hits=11 misses=23 compiled=23 cc_ms=64.498 emit (ms): probe=0.070 scan=4.116 (684/6 units) plan=8.893 leaves=13.831 ask=0.686 ir=27.560 glue=1.191 render=1.059 publish=62.704 fence=0.132  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=8  objs: compiled=23 local=0 backing=0 host=0/23 ns=187323080 end_ns=736248110119
+test-profile clang_stage jobs=11 reused=0 ns=375594 end_ns=737493732341
+test-profile emit_receipt hits=14 misses=11 compiled=11 cc_ms=20.071 emit (ms): probe=0.071 scan=4.313 (474/8 units) plan=8.340 leaves=13.425 ask=0.766 ir=9.002 glue=0.616 render=0.406 publish=5.268 fence=0.700  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=2  objs: compiled=11 local=0 backing=0 host=0/11 ns=64631475 end_ns=737516957037
+test-profile clang_stage jobs=26 reused=0 ns=1171998 end_ns=738937774127
+test-profile emit_receipt hits=17 misses=26 compiled=26 cc_ms=81.060 emit (ms): probe=0.068 scan=5.815 (475/299 units) plan=10.128 leaves=14.147 ask=1.504 ir=37.916 glue=3.026 render=1.391 publish=85.072 fence=0.142  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=13  objs: compiled=26 local=0 backing=0 host=0/26 ns=243761426 end_ns=739101481243
+test-profile clang_stage jobs=31 reused=0 ns=4051016 end_ns=740108390451
+test-profile emit_receipt hits=11 misses=31 compiled=31 cc_ms=115.830 emit (ms): probe=0.062 scan=5.253 (679/65 units) plan=11.044 leaves=16.667 ask=0.950 ir=57.216 glue=2.099 render=1.416 publish=84.757 fence=0.154  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=18  objs: compiled=31 local=0 backing=0 host=0/31 ns=298403357 end_ns=740303419129
+test-profile clang_stage jobs=16 reused=0 ns=365649 end_ns=740999858521
+test-profile emit_receipt hits=10 misses=16 compiled=16 cc_ms=23.993 emit (ms): probe=0.074 scan=5.629 (469/22 units) plan=8.828 leaves=14.206 ask=1.532 ir=7.930 glue=0.652 render=0.774 publish=49.225 fence=1.078  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=3  objs: compiled=16 local=0 backing=0 host=0/16 ns=114941699 end_ns=741070366851
+test-profile clang_stage jobs=8 reused=0 ns=504427 end_ns=742306222824
+test-profile emit_receipt hits=25 misses=8 compiled=8 cc_ms=101.445 emit (ms): probe=0.073 scan=6.025 (487/236 units) plan=10.117 leaves=14.211 ask=1.182 ir=55.044 glue=2.266 render=0.734 publish=11.045 fence=0.282  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=4  objs: compiled=8 local=0 backing=0 host=0/8 ns=205222549 end_ns=742416829301
+test-profile clang_stage jobs=3 reused=0 ns=406339 end_ns=742881037721
+test-profile emit_receipt hits=30 misses=3 compiled=3 cc_ms=87.386 emit (ms): probe=0.064 scan=4.590 (661/32 units) plan=11.668 leaves=13.474 ask=1.538 ir=42.793 glue=2.028 render=0.212 publish=4.879 fence=0.310  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=2  objs: compiled=3 local=0 backing=0 host=0/3 ns=171477321 end_ns=742971960483
+test-profile clang_stage jobs=45 reused=0 ns=2926980 end_ns=743226953536
+test-profile emit_receipt hits=1 misses=45 compiled=45 cc_ms=115.990 emit (ms): probe=0.063 scan=13.296 (460/640 units) plan=22.095 leaves=8.530 ask=0.903 ir=87.160 glue=3.228 render=10.499 publish=119.521 fence=0.149  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=24  objs: compiled=45 local=0 backing=0 host=0/45 ns=388089514 end_ns=743458778978
+test-profile clang_stage jobs=38 reused=0 ns=1361932 end_ns=744223281352
+test-profile emit_receipt hits=1 misses=38 compiled=38 cc_ms=81.109 emit (ms): probe=0.077 scan=4.438 (550/2 units) plan=10.461 leaves=7.014 ask=0.667 ir=35.490 glue=1.614 render=6.742 publish=97.589 fence=0.169  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=17  objs: compiled=38 local=0 backing=0 host=0/38 ns=248476107 end_ns=744398430291
+test-profile clang_stage jobs=3 reused=0 ns=582574 end_ns=745927518124
+test-profile emit_receipt hits=36 misses=3 compiled=3 cc_ms=59.310 emit (ms): probe=0.088 scan=2.777 (550/2 units) plan=10.574 leaves=6.331 ask=1.140 ir=30.632 glue=1.004 render=0.866 publish=5.167 fence=0.202  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=1  objs: compiled=3 local=0 backing=0 host=0/3 ns=121181048 end_ns=745989552414
+test-profile clang_stage jobs=35 reused=0 ns=1766189 end_ns=747209903950
+test-profile emit_receipt hits=7 misses=35 compiled=35 cc_ms=163.493 emit (ms): probe=0.079 scan=6.789 (472/219 units) plan=12.552 leaves=8.596 ask=1.262 ir=109.028 glue=2.195 render=3.162 publish=115.863 fence=0.150  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=14  objs: compiled=35 local=0 backing=0 host=0/35 ns=427596775 end_ns=747486433558
+test-profile clang_stage jobs=3 reused=0 ns=739809 end_ns=748195942863
+test-profile emit_receipt hits=39 misses=3 compiled=3 cc_ms=104.687 emit (ms): probe=0.070 scan=4.044 (689/2 units) plan=13.670 leaves=6.590 ask=1.790 ir=69.095 glue=2.296 render=0.213 publish=7.381 fence=0.280  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=2  objs: compiled=3 local=0 backing=0 host=0/3 ns=214018182 end_ns=748305722400
+test-profile clang_stage jobs=27 reused=0 ns=1452779 end_ns=749534000796
+test-profile emit_receipt hits=2 misses=27 compiled=27 cc_ms=89.411 emit (ms): probe=0.060 scan=3.166 (604/4 units) plan=9.707 leaves=15.037 ask=0.922 ir=56.881 glue=1.715 render=2.422 publish=100.217 fence=0.114  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=6  objs: compiled=27 local=0 backing=0 host=0/27 ns=281722356 end_ns=749721110756
+test-profile clang_stage jobs=25 reused=0 ns=1216235 end_ns=750232381750
+test-profile emit_receipt hits=17 misses=25 compiled=25 cc_ms=115.887 emit (ms): probe=0.065 scan=4.771 (602/125 units) plan=11.053 leaves=6.019 ask=1.143 ir=72.267 glue=2.255 render=2.595 publish=77.353 fence=0.140  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=10  objs: compiled=25 local=0 backing=0 host=0/25 ns=297181615 end_ns=750422744960
+test-profile clang_stage jobs=53 reused=0 ns=1979619 end_ns=751038911684
+test-profile emit_receipt hits=1 misses=53 compiled=53 cc_ms=172.878 emit (ms): probe=0.064 scan=12.789 (475/1025 units) plan=20.324 leaves=8.912 ask=0.805 ir=51.490 glue=2.179 render=2.509 publish=103.206 fence=0.157  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=32  objs: compiled=53 local=0 backing=0 host=0/53 ns=378497827 end_ns=751311396775
+test-profile clang_stage jobs=45 reused=0 ns=1749755 end_ns=752705635327
+test-profile emit_receipt hits=1 misses=45 compiled=45 cc_ms=158.759 emit (ms): probe=0.073 scan=12.116 (505/536 units) plan=14.638 leaves=7.718 ask=0.656 ir=76.294 glue=3.204 render=2.463 publish=92.988 fence=0.125  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=24  objs: compiled=45 local=0 backing=0 host=0/45 ns=377259219 end_ns=752953248981
+test-profile clang_stage jobs=31 reused=0 ns=2157396 end_ns=754745325971
+test-profile emit_receipt hits=11 misses=31 compiled=31 cc_ms=124.536 emit (ms): probe=0.080 scan=6.750 (881/20 units) plan=14.786 leaves=9.219 ask=2.035 ir=52.623 glue=2.185 render=2.152 publish=100.202 fence=0.157  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=10  objs: compiled=31 local=0 backing=0 host=0/31 ns=321038350 end_ns=754965080928
+test-profile clang_stage jobs=14 reused=0 ns=688263 end_ns=755799213676
+test-profile emit_receipt hits=28 misses=14 compiled=14 cc_ms=116.332 emit (ms): probe=0.072 scan=4.743 (881/6 units) plan=11.431 leaves=7.329 ask=1.319 ir=50.395 glue=2.618 render=1.037 publish=12.277 fence=0.256  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=6  objs: compiled=14 local=0 backing=0 host=0/14 ns=213588738 end_ns=755925376527
+test-profile clang_stage jobs=45 reused=0 ns=1386239 end_ns=756371600341
+test-profile emit_receipt hits=1 misses=45 compiled=45 cc_ms=104.000 emit (ms): probe=0.056 scan=16.729 (528/1539 units) plan=24.078 leaves=13.297 ask=0.705 ir=62.316 glue=3.239 render=3.653 publish=109.936 fence=0.198  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=24  objs: compiled=45 local=0 backing=0 host=0/45 ns=344274343 end_ns=756583105974
+test-profile clang_stage jobs=53 reused=0 ns=2762634 end_ns=757114931018
+test-profile emit_receipt hits=1 misses=53 compiled=53 cc_ms=141.789 emit (ms): probe=0.060 scan=18.097 (887/1030 units) plan=22.236 leaves=10.737 ask=0.874 ir=76.378 glue=5.534 render=11.209 publish=95.037 fence=0.145  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=32  objs: compiled=53 local=0 backing=0 host=0/53 ns=387892800 end_ns=757346772795
+test-profile clang_stage jobs=43 reused=0 ns=2375002 end_ns=757660286387
+test-profile emit_receipt hits=3 misses=43 compiled=43 cc_ms=113.456 emit (ms): probe=0.077 scan=13.007 (481/622 units) plan=15.499 leaves=16.833 ask=0.692 ir=43.012 glue=1.279 render=2.082 publish=81.846 fence=0.104  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=24  objs: compiled=43 local=0 backing=0 host=0/43 ns=291387734 end_ns=757850900413
+test-profile clang_stage jobs=159 reused=0 ns=15364236 end_ns=773547262426
+test-profile emit_receipt hits=7 misses=159 compiled=159 cc_ms=2079.441 emit (ms): probe=0.068 scan=537.818 (1089/25435 units) plan=3413.803 leaves=81.357 ask=4.262 ir=4914.279 glue=81.822 render=95.037 publish=1073.545 fence=0.837  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=138  objs: compiled=159 local=0 backing=0 host=0/159 ns=13761498226 end_ns=776684874634
+test-profile clang_stage jobs=52 reused=0 ns=2334932 end_ns=777186284476
+test-profile emit_receipt hits=2 misses=52 compiled=52 cc_ms=140.050 emit (ms): probe=0.063 scan=35.738 (1405/68 units) plan=24.093 leaves=10.879 ask=1.102 ir=83.129 glue=3.674 render=9.453 publish=163.468 fence=0.181  fn misses: edited=0 moved=0 new=0 evicted=0 unknown=32  objs: compiled=52 local=0 backing=0 host=0/52 ns=480730163 end_ns=777484424839
+query-v2 test scope=workspace
+css.CSS fuzz tokens, nesting, malformed and dynamic values cannot trap (depth 0, Direct) native
+  pass cases=8
+css.a partial restyle gives what a whole pass gives (depth 0, Direct) native
+  pass cases=8
+css.a query finds what matching every element finds (depth 0, Direct) native
+  pass cases=8
+css.answers of :has() kept for a whole tree are those of looking below each element (depth 0, Direct) native
+  pass cases=8
+fonts.font fuzz: bytes, truncated tables and mutations do not trap (depth 0, Direct) vm
+  pass cases=8
+js.finding text gives the first place, for every width and length (depth 0, Direct) vm
+  pass cases=8
+layout.any sequence of edits gives the boxes of a cold layout (depth 0, Direct) native
+  pass cases=8
+layout.boxes kept across a change of style are those of a new layout (depth 0, Direct) native
+  pass cases=8
+layout.differential block continuation across fractional constraints and changing append boundaries (depth 0, Direct) native
+  pass cases=8
+layout.differential paint journals on ordinary, anonymous and shared boxes (depth 0, Direct) native
+  pass cases=8
+layout.differential reflow with random tree, style, text, table and float changes (depth 0, Direct) native
+  pass cases=8
+layout.mixed layout arenas stay connected and indexable (depth 0, Direct) native
+  pass cases=8
+layout.resumed solves give the boxes of a cold layout (depth 0, Direct) native
+  pass cases=8
+layout.shrink-to-fit flex rows keep atomic labels on one line (depth 0, Direct) native
+  pass cases=8
+net.fuzz HTTP/2 traffic with bytes changed (depth 0, Direct) native
+  pass cases=8
+net.fuzz HTTP/2 traffic, whole and in pieces (depth 0, Direct) native
+  pass cases=8
+raster.a layer that was drawn on in part gives what a whole one gives (depth 0, Direct) vm
+  cutover to native: VM byte cap spent (67108864)
+  pass cases=8
+tls12.fuzz arbitrary stream and record framing (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz authenticated post-handshake control records (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz framed handshakes and DER diagnostics (depth 0, Direct) native
+  pass cases=8
+tls12.fuzz recorded handshake lengths contents and truncations (depth 0, Direct) native
+  pass cases=8
+web.style invalidation: frames, class changes and retargeted transitions agree with a new start (depth 0, Direct) native
+  pass cases=8
+ok listed=0 picked=2666 executed=2482 passed=2666 failed=0 skipped=0 refused=0 cached=184
+	Command being timed: "env BLOOD_TEST_COHORT=1 BLOOD_TEST_VM=1 BLOOD_TEST_PROFILE=1 blood test --all-reaching"
+	User time (seconds): 1206.62
+	System time (seconds): 166.33
+	Percent of CPU this job got: 483%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:43.75
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20222136
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1293
+	Minor (reclaiming a frame) page faults: 24773783
+	Voluntary context switches: 774906
+	Involuntary context switches: 30262
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 11663416
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0
