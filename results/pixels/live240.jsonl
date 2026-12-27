@@ -1,0 +1,4 @@
+{"eng":"chrome","dim":"20x12","up":240,"of":240,"stop":"","mem_start":15538,"mem":1370,"launch_s":10.036,"deaths":0}
+{"top_level_processes":480}
+{"live_fps":10,"frames":2191,"repaints":525840,"seconds":219,"late":907,"bad":0,"ms_p50":70,"ms_p99":204,"mem":723,"deaths":0}
+{"shot_frames":0,"shots":0,"update_and_shot_ms_p50":0,"mem_end":723,"lost":0,"deaths":0,"total_s":229.142}

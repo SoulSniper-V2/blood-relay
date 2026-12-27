@@ -1,0 +1,8 @@
+<!doctype html><meta charset=utf-8><title>pixel</title><style>*{margin:0}body{width:96px;height:96px;overflow:hidden;font:700 11px Arial,sans-serif}#b{padding:7px 8px}</style><body><div id=b></div><script>
+const n=+location.search.slice(1),b=document.getElementById('b');b.textContent='browser '+n
+// 17 shades from 0 = figure (blood red) to 16 = ground (bone)
+let css='';for(let i=0;i<17;i++){const t=i/16,m=(a,c)=>Math.round(a+(c-a)*t);css+=`.g${i}{background:rgb(${m(150,246)},${m(8,244)},${m(20,238)});color:${t>.5?'#cfc9bd':'#b5414b'}}`}
+document.head.insertAdjacentHTML('beforeend','<style>'+css+'</style>');document.body.className='g16'
+// every browser keeps its own live connection, repaints when its shade arrives, then reports the colour it really has
+const s=new WebSocket('ws://127.0.0.1:8098/');s.binaryType='arraybuffer';s.onopen=()=>s.send('hi'+n)
+s.onmessage=e=>{const v=new Uint8Array(e.data)[0];document.body.className='g'+v;s.send(getComputedStyle(document.body).backgroundColor)}</script>

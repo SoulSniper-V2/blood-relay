@@ -1,0 +1,4 @@
+{"eng":"blood","dim":"40x25","up":1000,"of":1000,"stop":"","mem_start":15534,"mem":5922,"launch_s":9.595,"deaths":0}
+{"top_level_processes":1000}
+{"live_fps":10,"frames":2191,"repaints":2191000,"seconds":219,"late":73,"bad":0,"ms_p50":50,"ms_p99":124,"mem":2360,"deaths":0}
+{"shot_frames":0,"shots":0,"update_and_shot_ms_p50":0,"mem_end":2360,"lost":0,"deaths":0,"total_s":228.729}
