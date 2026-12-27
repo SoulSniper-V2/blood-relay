@@ -1,5 +1,11 @@
 # Blood Relay
 
+**Can you trick `blood test` into skipping the wrong test?** @_sneeker_ found a way: swap two function calls whose names are the same length. I did it in 100 places. Blood 0.0.22 (Dec 24) missed all 100 bugs. Blood 0.0.24 (Dec 26) caught all 100, running one test each time. On 40 random edits to Blood's own packages, skipping found the same failures as running everything. [Results, limits and scripts](trick/README.md)
+
+> **Use 0.0.23 or later.** The first experiment, below, is pinned to 0.0.21, which can pass a test against stale compiled code after an edit. Its broken runs were each compared with a clean run and matched, but don't copy that version.
+
+## First experiment: moving test results between machines
+
 **A fresh Linux machine can reuse Blood test results from a different checkout.** I tried it on a color grid and then deliberately broke RGB parsing in [Blood Browser](https://github.com/context-dot-dev/blood-browser).
 
 | Workload | Tests selected | Reused | Executed | Outcome |

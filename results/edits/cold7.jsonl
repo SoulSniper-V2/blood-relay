@@ -1,0 +1,5 @@
+{"file": "pkg/syntax/syntax/ws_probe.blood", "line": 233, "cold_t": 76.3, "cold_ran": 2567, "cold_fail": [], "skip_fail": [], "same": true, "cache_used": true}
+{"file": "pkg/md/render_ansi.blood", "line": 480, "cold_t": 75.4, "cold_ran": 2567, "cold_fail": [], "skip_fail": [], "same": true, "cache_used": true}
+{"file": "pkg/md/render_ansi.blood", "line": 183, "cold_t": 82.2, "cold_ran": 2567, "cold_fail": [], "skip_fail": [], "same": true, "cache_used": true}
+{"file": "pkg/shader/controls.blood", "line": 271, "cold_t": 76.2, "cold_ran": 2567, "cold_fail": ["shader.vec4 controls preserve all four components in knobs and leva"], "skip_fail": ["shader.vec4 controls preserve all four components in knobs and leva"], "same": true, "cache_used": true}
+{"file": "pkg/regex/teddy/batch.blood", "line": 785, "cold_t": 75.3, "cold_ran": 2567, "cold_fail": [], "skip_fail": [], "same": true, "cache_used": true}
